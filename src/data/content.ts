@@ -39,14 +39,11 @@ export const site = {
   email: 'D.Bajic@tudelft.nl',
   section: 'Section Industrial Microbiology',
   // Homepage headline: one sentence; the second part is set in the color gradient.
-  headline: ['How does the architecture of living systems', 'shape their ecology and evolution?'],
-  statement: 'How does the architecture of living systems shape their ecology and evolution?',
+  headline: ['How does the architecture of microbial systems', 'shape their function?'],
+  statement: 'How does the architecture of microbial systems shape their function?',
   lede:
-    'We build models that predictively link the architecture of complex living systems to their emergent ' +
-    'function. For example, we ask how metabolic networks shape an organism’s phenotype, its evolution and its ecology, ' +
-    'or how microbial interaction networks shape ecosystem function. We combine theory and computation ' +
-    'with experiments in simple model communities. Increasingly, we take these models to real-world microbiomes in ' +
-    'agriculture, bioremediation and industrial fermentation.',
+    'Living systems reuse a handful of architectures across scales. For example, metabolism funnels hundreds of pathways around a small bow-tie core, and microbial interactions, for all their complexity, can often be captured by a few dimensions. We aim to predictively understand how these architectures shape the function of microbes and their communities. We combine theory, simulation and experiments in simple model communities, ' +
+    'and deploy our models to real-world microbiomes across agriculture, environment and industry.',
   links: {
     scholar: 'https://scholar.google.com/citations?user=6tfrMqYAAAAJ',
     orcid: 'https://orcid.org/0000-0002-6716-7898',
