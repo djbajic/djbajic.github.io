@@ -16,6 +16,7 @@ const hasLogo = (f: string | undefined) => !!f && existsSync(join(process.cwd(),
             ? <img src={encodeURI(`/img/funders/${f.logo}`)} alt={f.full} loading="lazy"
                 style={`--h:${f.height ?? 72}px`} />
             : <span class="wordmark">{f.name}</span>}
+          {hasLogo(f.logo2) && <img src={encodeURI(`/img/funders/${f.logo2}`)} alt="" loading="lazy" style={`--h:${f.height2 ?? f.height ?? 72}px`} />}
           {f.label && <span class="label">{f.label}</span>}
         </span>
         {!compact && f.grant && <span class="grant">{f.grant}</span>}

@@ -1,6 +1,7 @@
 # Funding — shown on the homepage ("Supported by") and in the footer.
 # logo:  file name inside public/img/funders/ (SVG, PNG, JPG or WebP).
 # label: optional text set next to the logo (use it when the logo alone doesn't name the program).
+# logo2 / height2: optional second logo shown after the first (e.g. a project logo).
 # height: logo height in pixels on the homepage (footer uses ~40% of it). Tall logos need a larger number.
 # grant: optional small line under it, e.g. "NWO Open Competition XS · OCENW.XS.123"
 # If a logo file is missing, the name is shown as text instead, so the site never breaks.
@@ -13,7 +14,16 @@
 - name: Zero Emission Biotechnology
   full: Zero Emission Biotechnology Program, Department of Biotechnology, TU Delft
   logo: tud-biotechnology.svg
-  height: 72
+  height: 50
   label: Zero Emission Biotechnology Program
-  url: https://www.tudelft.nl/tnw/over-faculteit/afdelingen/biotechnology/zero-emission-biotechnology-program
+  url: https://www.tudelft.nl/tnw/over-faculteit/afdelingen/biotechnology
+  grant: ''
+- name: PURE-WAY
+  full: 'PURE-WAY, Marie Skłodowska-Curie Actions Staff Exchanges, funded by the European Union'
+  logo: eu-flag.svg
+  height: 60
+  logo2: pure-way.png
+  height2: 66
+  label: PURE‑WAY · MSCA Staff Exchanges
+  url: https://cordis.europa.eu/project/id/101236277
   grant: ''

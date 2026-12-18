@@ -19,7 +19,7 @@ export type ThemeId = 'architecture' | 'assembly' | 'function' | 'models' | 'oth
 
 export const pubs = (load(pubsRaw) as Pub[]).sort((a, b) => b.year - a.year);
 export const people = load(peopleRaw) as Person[];
-export type Funder = { name: string; full: string; logo?: string; label?: string; url?: string; grant?: string; height?: number };
+export type Funder = { name: string; full: string; logo?: string; label?: string; url?: string; grant?: string; height?: number; logo2?: string; height2?: number };
 export const funders = (load(fundersRaw) as Funder[]) ?? [];
 export type Collaborator = { institution: string; place?: string; map?: [number, number]; logos?: string[]; people: { name: string; url?: string }[] };
 export const collaborators = (load(collabRaw) as Collaborator[]) ?? [];
